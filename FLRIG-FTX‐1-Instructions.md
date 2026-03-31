@@ -13,12 +13,18 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 
 <img width="743" height="287" alt="FTX1-VFO-mode-tab" src="https://github.com/user-attachments/assets/3660822e-901e-4b09-8748-937485548c81" />
 
-- clicking the `VFO/Mem` button toggles between VFO and Memory mode. Sometimes clicking it does not switch the FTX-1. But if I press the `V/M` button on the FTX-1 a couple times, the button on FLRIG will start working again. Maybe it's in a Memory mode other than `M-ALL`?
 - buttons with labels such as `Scan STOP/SHF-START` Have two operations:
  - regular click stops the scan.
  - clicking while holding down shift button will start the scan when in memory mode (right click will do the same).
 
 - The tooltips will give more info on controls.
+
+
+**Memory Mode Toggle:**
+
+- clicking the `VFO/Mem` button toggles between VFO and Memory mode. Sometimes clicking it does not switch the FTX-1. But if I press the `V/M` button on the FTX-1 a couple times, the button on FLRIG will start working again. Maybe it's in a Memory mode other than `M-ALL`?
+
+<img width="740" height="289" alt="FTX1-Memory-Mode-Toggle" src="https://github.com/user-attachments/assets/7dddb66b-c126-45a5-8fd4-9aaa6e0dc5cf" />
 
 
 **Memory Name:**
