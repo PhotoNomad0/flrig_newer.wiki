@@ -1,11 +1,24 @@
+**Usage:**
+
+Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific functionality.
+
+
 **Show Controls Button:**
 
 <img width="743" height="287" alt="FTX1-VFO-mode-show-controls" src="https://github.com/user-attachments/assets/a4c6d9cd-acf5-4367-9c7c-bc6907529a1b" />
 
+- Click the `Show/Hide Controls` Down button on right side of FLRIG to open the Control Tabs (click one or two times). Then you will see the FTX-1 tab between `Misc.` and `A` Tabs
 
 **FTX-1 Tab:**
 
 <img width="743" height="287" alt="FTX1-VFO-mode-tab" src="https://github.com/user-attachments/assets/3660822e-901e-4b09-8748-937485548c81" />
+
+- clicking the `VFO/Mem` button toggles between VFO and Memory mode. Sometimes clicking it does not switch the FTX-1. But if I press the `V/M` button on the FTX-1 a couple times, the button on FLRIG will start working again. Maybe it's in a Memory mode other than `M-ALL`?
+- buttons with labels such as `Scan STOP/SHF-START` Have two operations:
+ - regular click stops the scan.
+ - clicking while holding down shift button will start the scan when in memory mode (right click will do the same).
+
+- The tooltips will give more info on controls.
 
 
 **Memory Name:**
