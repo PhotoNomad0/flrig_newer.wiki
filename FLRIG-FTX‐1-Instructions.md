@@ -5,7 +5,7 @@ This is an unofficial extension of FLRIG public source to include support for `Y
 
 Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific functionality.
 
-Note: currently only wide UI is supported with the `FTX-1` tab. Under `Config/Setup/Configuration/User Interface` select `wide UI`
+**Note:** currently only wide UI is supported with the `FTX-1` tab. Under `Config/Setup/Configuration/User Interface` select `wide UI`
 
 
 ## **Show Controls Button:**
