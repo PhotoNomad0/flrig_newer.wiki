@@ -1,6 +1,8 @@
 ## **Note:** 
 This is an unofficial extension of FLRIG public source to include support for `Yaesu FTX-1` rig.
 
+Also starting a https://github.com/PhotoNomad0/flrig_newer/wiki/FLRIG-FTX%E2%80%901-Troubleshooting
+
 ## **Usage:**
 
 Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific functionality.
