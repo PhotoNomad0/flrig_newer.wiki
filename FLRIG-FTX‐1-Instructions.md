@@ -18,7 +18,7 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 
 ## **FTX-1 Tab:**
 
-<img width="743" height="287" alt="FTX1-VFO-mode-tab" src="https://github.com/user-attachments/assets/3660822e-901e-4b09-8748-937485548c81" />
+<img width="765" height="291" alt="Extra Buttons FTX1 Tab" src="https://github.com/user-attachments/assets/19fcf01f-8cdb-432f-af95-8e5826b1a83e" />
 
 - buttons with labels such as `Scan STOP/SHF-START` Have two operations:
  - regular click stops the scan.
@@ -26,6 +26,18 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 
 - The tooltips will give more info on controls.
 
+
+## **RX/TX Audio Selection:**
+
+<img width="765" height="291" alt="Extra Buttons selectors" src="https://github.com/user-attachments/assets/e2d3ade2-6679-4b50-811b-80c54b18c882" />
+
+- These buttons are for routing audio
+  - top button is RX selector - it is a toggle button with two states: 
+    - receive from single receiver (the current)
+    - receive from dual receivers (both main and sub)
+  - bottom button is TX selector - it is a toggle button with two states: 
+    - transmit through main transceiver
+    - transmit through sub transceiver
 
 ## **Memory Mode Toggle:**
 
