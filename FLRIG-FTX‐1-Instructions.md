@@ -54,3 +54,5 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 ## **Channel Selector:**
 
 <img width="743" height="293" alt="FTX1-Channel-Selector-2" src="https://github.com/user-attachments/assets/24181a3e-c001-4e1d-8789-95c07715fb30" />
+
+The list is populated with channels that have been previously saved showing the tags.  And also the 60m memory channels added by Yaesu.
