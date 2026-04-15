@@ -7,7 +7,19 @@ Also starting a [Troubleshooting](https://github.com/PhotoNomad0/flrig_newer/wik
 
 Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific functionality.
 
-**Note:** currently only wide UI is supported with the `FTX-1` tab. Under `Config/Setup/Configuration/User Interface` select `wide UI`
+**Note:** currently only wide UI is supported with the `FTX-1` tab. 
+
+- Under `Config/Setup/Configuration/User Interface` select `wide UI`
+
+<img width="739" height="292" alt="Config User Interface" src="https://github.com/user-attachments/assets/a211001f-28ef-4c35-8e55-7bfa2569c83f" />
+
+- Then select wide:
+
+<img width="430" height="168" alt="Wide UI" src="https://github.com/user-attachments/assets/18f01c79-22ae-426c-9f7a-ffe4d4461954" />
+
+- Now connect tabs to the main FLRIG dialog:
+
+<img width="763" height="212" alt="Embed tabs" src="https://github.com/user-attachments/assets/60d1945e-dce7-4769-91c7-1eee632e8b80" />
 
 
 ## **Show Controls Button:**
