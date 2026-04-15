@@ -17,7 +17,7 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 
 <img width="430" height="168" alt="Wide UI" src="https://github.com/user-attachments/assets/18f01c79-22ae-426c-9f7a-ffe4d4461954" />
 
-- Now connect tabs to the main FLRIG dialog:
+- Now connect tabs to the main FLRIG dialog by checking `Embed Tabs`:
 
 <img width="763" height="212" alt="Embed tabs" src="https://github.com/user-attachments/assets/60d1945e-dce7-4769-91c7-1eee632e8b80" />
 
