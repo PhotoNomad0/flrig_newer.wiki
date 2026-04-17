@@ -30,7 +30,7 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 
 ## **FTX-1 Tab:**
 
-<img width="765" height="291" alt="Extra Buttons FTX1 Tab" src="https://github.com/user-attachments/assets/19fcf01f-8cdb-432f-af95-8e5826b1a83e" />
+<img width="740" height="293" alt="FTX1 Tab" src="https://github.com/user-attachments/assets/695dbb78-316b-4430-a075-565a352412dd" />
 
 - buttons with labels such as `Scan STOP/SHF-START` Have two operations:
  - regular click stops the scan.
