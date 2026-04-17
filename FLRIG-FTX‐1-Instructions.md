@@ -41,13 +41,13 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 
 ## **RX/TX Audio Selection:**
 
-<img width="765" height="291" alt="Extra Buttons selectors" src="https://github.com/user-attachments/assets/e2d3ade2-6679-4b50-811b-80c54b18c882" />
+<img width="740" height="293" alt="TX n RX Selection" src="https://github.com/user-attachments/assets/b761b092-8a1a-4e85-a787-700e2281bb5b" />
 
 - These buttons are for routing audio
-  - top button is RX selector - it is a toggle button with two states: 
-    - receive from single receiver (the current)
-    - receive from dual receivers (both main and sub)
-  - bottom button is TX selector - it is a toggle button with two states: 
+  - top button is RX Source selector - it is a toggle button with two states: 
+    - receive from single receiver (the current - Main or Sub)
+    - receive from dual receivers (both main and sub).  Note that this option is not available if both main and sub receivers are on HF band (limitation of the FTX-1)
+  - bottom button is TX Destination selector - it is a toggle button with two states: 
     - transmit through main transceiver
     - transmit through sub transceiver
 
