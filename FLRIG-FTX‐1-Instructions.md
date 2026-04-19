@@ -43,7 +43,7 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 
 <img width="740" height="293" alt="TX n RX Selection" src="https://github.com/user-attachments/assets/b761b092-8a1a-4e85-a787-700e2281bb5b" />
 
-- These buttons are for routing audio
+- These buttons are for routing audio. Only applicable when xcvr display is in dual rcvr mode (push DISP button to switch between single and dual radio displays)
   - top button is RX Source selector - it is a toggle button with two states: 
     - receive from single receiver (the current - Main or Sub)
     - receive from dual receivers (both main and sub).  Note that this option is not available if both main and sub receivers are on HF band (limitation of the FTX-1)
