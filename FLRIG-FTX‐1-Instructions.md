@@ -1,7 +1,7 @@
 ## **Note:** 
-This is an unofficial extension of FLRIG public source to include support for `Yaesu FTX-1` rig.
+This is an unofficial extension of FLRIG public source to include support for `Yaesu FTX-1` rig. Latest release at [FLRIG FTX-1](https://github.com/PhotoNomad0/flrig_newer/releases) 
 
-Also starting a [Troubleshooting](https://github.com/PhotoNomad0/flrig_newer/wiki/FLRIG-FTX%E2%80%901-Troubleshooting) Guide
+Also started a [Troubleshooting](https://github.com/PhotoNomad0/flrig_newer/wiki/FLRIG-FTX%E2%80%901-Troubleshooting) Guide
 
 ## **Usage:**
 
