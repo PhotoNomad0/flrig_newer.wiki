@@ -70,7 +70,7 @@ Under `Config/Setup/Transceiver` select `FTX-1` for rig to enable FTX-1 specific
 The list is populated with channels that have been previously saved showing the tags.  And also the 60m memory channels added by Yaesu.
 
 
-## **Clarifier:**
+## **RX Clarifier:**
 
 <img width="742" height="294" alt="Clarifier" src="https://github.com/user-attachments/assets/3250de9b-ceeb-4873-b08a-950003572abf" />
 
